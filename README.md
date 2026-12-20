@@ -27,7 +27,6 @@ O notebook lê diretamente o [ZIP oficial](https://archive.ics.uci.edu/static/pu
 | tests/test_sinal.py | Desempenho, integração e entradas inválidas |
 | requirements.txt | Versões das bibliotecas do aplicativo e do PyTest |
 | .github/workflows/testes.yml | Rodar a suíte no GitHub Actions a cada push ou pull request |
-| demo.mp4 | Demonstração legendada, sem áudio |
 
 ## 3. Execute no computador
 
