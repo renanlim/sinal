@@ -4,7 +4,6 @@
 
 O Sinal simula a triagem de uma equipe de retenção. O atendente informa seis atributos, o navegador envia os valores para uma API Flask e o modelo devolve **0 (permanência)** ou **1 (cancelamento)**. A aplicação só faz inferência. O treino acontece separadamente no notebook.
 
-[Relatório e treinamento](notebooks/Sinal.ipynb) · [Vídeo de demonstração com legendas, 54 s](demo.mp4) · [Testes](tests/test_sinal.py)
 
 ## 1. Conheça os dados
 
