@@ -1,0 +1,38 @@
+* {box-sizing:border-box}
+body {margin:0;background:#f3f6f5;color:#102e31;font:16px Arial,sans-serif}
+header {background:white;border-bottom:1px solid #dce5e2}
+header div, main {width:min(1020px,92%);margin:auto}
+header div,.topo,.exemplos,strong {display:flex;align-items:center;gap:12px}
+header div {height:68px;gap:24px;color:#546969;font-size:14px}
+strong {font-size:26px;color:#123739;letter-spacing:-1px}
+i {width:6px;height:24px;background:#12816e;border-radius:6px;box-shadow:-9px 5px #59c7a4,9px -5px #12816e;margin:0 10px}
+main {padding:36px 0}
+small {font-size:12px;font-weight:bold;letter-spacing:1.6px;color:#087564}
+h1 {font-size:clamp(30px,4vw,44px);letter-spacing:-1.8px;margin:9px 0}
+p {color:#516665;line-height:1.5;margin:0}
+section {margin:26px 0 18px;display:grid;grid-template-columns:1.6fr 1fr;gap:22px}
+form,aside {padding:30px;border-radius:20px}
+form {background:white;border:1px solid #dce5e2}
+.topo {justify-content:space-between}
+h2 {margin:0;font-size:22px;letter-spacing:-.6px}
+button {border:none;border-radius:9px;color:#087461;background:none;font-weight:bold;cursor:pointer;padding:8px 12px}
+button:hover,button.ativo {background:#ccf1e5}
+.exemplos {margin:18px 0 22px;color:#506867;font-size:14px;flex-wrap:wrap}
+.exemplos button {border:1px solid #97cdc0}
+.campos {display:grid;grid-template-columns:1fr 1fr;gap:18px}
+label {font-size:14px;font-weight:bold}
+input,select {margin-top:7px;border:1px solid #bfcfcb;padding:10px 12px;border-radius:8px;background:white;color:#163739;width:100%;height:43px;font-size:16px}
+:focus-visible {outline:3px solid #49bd9b}
+button[type=submit] {width:100%;margin-top:24px;background:#087566;color:white;font-size:16px;padding:14px 20px}
+button[type=submit]:hover {background:#075e54}
+button span {float:right;font-size:19px}
+aside {display:flex;flex-direction:column;background:#103739;color:white;--tom:#82e4bd}
+aside.alerta {--tom:#ffbc87}
+aside small,svg {color:var(--tom)}
+svg {margin:38px 0;width:100%}
+aside h2 {font-size:30px;letter-spacing:-1px}
+aside p {margin:14px 0 28px;color:#d8e7e4}
+footer {margin-top:auto;border-top:1px solid #ffffff35;padding-top:18px;color:#bfdbd5;font-size:14px}
+.fonte {font-size:13px}
+@media(max-width:800px){section{grid-template-columns:1fr}form,aside{padding:20px}svg{height:60px;margin:20px 0}}
+@media(max-width:480px){.campos{grid-template-columns:1fr}.exemplos{gap:6px;font-size:12px}}

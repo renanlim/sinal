@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sinal • Retenção de clientes</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script defer src="/static/app.js"></script>
+</head>
+<body>
+<header><div><strong><i></i> Sinal</strong><span>Retenção de clientes</span></div></header>
+<main>
+  <small>SIMULADOR DE ATENDIMENTO</small>
+  <h1>O cliente pode cancelar?</h1>
+  <p>Use os dados dos primeiros 9 meses para prever a situação ao fim do 12º mês.</p>
+  <section>
+    <form id="perfil">
+      <div class="topo"><h2>Perfil do cliente</h2><button type="reset">Limpar</button></div>
+      <div class="exemplos">Preencher exemplo
+        <button type="button" id="a">Perfil A</button>
+        <button type="button" id="b">Perfil B</button>
+      </div>
+      <div class="campos">
+        <label>Registrou reclamação?
+          <select name="reclamacao" required><option value="">Selecione</option><option value="0">Não</option><option value="1">Sim</option></select>
+        </label>
+        <label>Situação da linha
+          <select name="status" required><option value="">Selecione</option><option value="1">Ativa</option><option value="2">Inativa</option></select>
+        </label>
+        {% for campo, titulo in [('meses','Meses de contrato'),('chamadas','Total de chamadas'),('sms','SMS enviados'),('falhas','Falhas de chamada')] %}
+        {% set minimo, maximo = limites[campo] %}
+        <label>{{ titulo }}
+          <input name="{{ campo }}" type="number" required min="{{ minimo }}" max="{{ maximo }}" placeholder="{{ minimo }} a {{ maximo }}">
+        </label>
+        {% endfor %}
+      </div>
+      <button type="submit">Classificar perfil <span>→</span></button>
+    </form>
+    <aside aria-live="polite">
+      <small>PREVISÃO DO MODELO</small>
+      <svg viewBox="0 0 300 90" aria-hidden="true">
+        <path d="M0 48H300 M0 15H300 M0 81H300" stroke="#ffffff25"/>
+        <path d="M0 48H58L78 32L101 70L130 9L159 80L181 38L200 48H273" stroke="currentColor" stroke-width="4" fill="none" stroke-linejoin="round"/>
+        <circle cx="273" cy="48" r="7" fill="currentColor"/>
+      </svg>
+      <h2 id="resultado">Aguardando dados</h2>
+      <p id="orientacao">Preencha os campos ou escolha um exemplo e clique em Classificar perfil.</p>
+      <footer>Classificação binária • Uso acadêmico</footer>
+    </aside>
+  </section>
+  <p class="fonte">Fonte dos dados · Iranian Churn, UCI Machine Learning Repository</p>
+</main>
+</body>
+</html>
